@@ -1,0 +1,1 @@
+Apache-2.0 lisansını kullanarak forklayabilir, üstüne projeler yapabilirsiniz. Herhangi bir forktan dolayı oluşan dolandırıcılık, telif hakkı, vs. sorunlardan sorumluluk kabul edilmemektedir. Detaylar: https://github.com/BasicOS2025/transit-tr/tree/main?tab=Apache-2.0-1-ov-file
