@@ -1,0 +1,2 @@
+https://github.com/BasicOS2025/transit-tr/tree/main/docs adresinde bulabilirsiniz.
+Genel API docsları eklenmektedir zamanla, onlara yakında https://github.com/BasicOS-and-BasicApps/TurkeyGTFSTests buradan erişebileceksiniz.
